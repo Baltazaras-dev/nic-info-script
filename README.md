@@ -47,7 +47,7 @@ curl.exe -L https://raw.githubusercontent.com/Baltazaras-dev/nic-info-script/mai
 Type this and press **Enter**:
 
 ```powershell
-nic-info-script.py
+nic-info-script.ps1
 ```
 
 You see all the network information.
