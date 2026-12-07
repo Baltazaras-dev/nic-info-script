@@ -6,7 +6,7 @@ A simple Python script that shows all Windows network settings.
 
 ## Step-by-Step Guide
 
-### Step 1: Open PowerShell as Administrator
+### Step 1: Open PowerShell
 
 1. Press the **Windows key** on your keyboard (or click the **Start** button at the bottom of the screen).
 2. Type **`PowerShell`** *(press Enter)*.
