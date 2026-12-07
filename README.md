@@ -1,6 +1,6 @@
 # nic-info-script
 
-A simple Python script that shows all Windows network settings.
+A simple Powershell script that shows all Windows network settings.
 
 ---
 
@@ -15,22 +15,14 @@ A simple Python script that shows all Windows network settings.
 
 ---
 
-### Step 2: Make Sure Python Is Installed (First Time Only)
+### Step 2: Make Sure you have rights to run it
 
 Copy and paste this command, then press **Enter**:
 
 ```powershell
-python --version
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ```
-
-- If you see something like `Python 3.12.x`, you are ready—skip to **Step 3**.
-- If it says Python is not found (or opens the Microsoft Store), close the Store and run this command in the PowerShell window:
-
-```powershell
-winget install -e --id Python.Python.3.12 --accept-source-agreements --accept-package-agreements
-```
-
-Wait until it says **Successfully installed**, then **close** the PowerShell window and open it again using **Step 1**.
+Press [Y]
 
 ---
 
@@ -45,7 +37,7 @@ cd ~
 Now copy and paste this line to download the script and press **Enter**:
 
 ```powershell
-curl.exe -L https://raw.githubusercontent.com/Baltazaras-dev/nic-info-script/main/nic-info-script.py -o nic-info-script.py
+curl.exe -L https://raw.githubusercontent.com/Baltazaras-dev/nic-info-script/main/nic-info-script.ps1 -o nic-info-script.ps1
 ```
 
 ---
@@ -55,7 +47,7 @@ curl.exe -L https://raw.githubusercontent.com/Baltazaras-dev/nic-info-script/mai
 Type this and press **Enter**:
 
 ```powershell
-python nic-info-script.py
+nic-info-script.py
 ```
 
 You see all the network information.
